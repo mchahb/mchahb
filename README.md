@@ -7,13 +7,12 @@ Je conçois des applications web et j'héberge moi-même ce que je déploie, du 
 
 ### Projets
 
-| | | |
-|---|---|---|
-| **NT Career** | Suivi de candidatures, extraction d'offres et génération de documents assistées par IA | `Next.js` `Supabase` `Stripe` |
-| **NT Perf** | Application de suivi de performance | `Next.js` `Supabase` |
-| **VPS Monitor** | Supervision serveur : un binaire Go statique de ~8 Mo, interface embarquée | `Go` |
-| **Mini-SIEM** | Détection d'événements de sécurité (SSH, systemd, auditd) avec alertes Discord | `Python` `systemd` |
-| **Mail Watch** | Moteur de règles IMAP qui déclenche des actions sur les mails reçus | `Python` |
+<p>
+  <img src="assets/cards/nt-career.svg" width="49%" alt="NT Career"/>
+  <img src="assets/cards/nt-perf.svg" width="49%" alt="NT Perf"/>
+  <img src="assets/cards/vps-monitor.svg" width="49%" alt="VPS Monitor"/>
+  <img src="assets/cards/mini-siem.svg" width="49%" alt="Mini-SIEM"/>
+</p>
 
 <sub>Projets développés au sein de <a href="https://github.com/NT-Toolkit">@NT-Toolkit</a>. Des projets cybersécurité arrivent ici.</sub>
 
