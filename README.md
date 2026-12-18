@@ -1,7 +1,7 @@
 <img src="assets/header-dark.svg#gh-dark-mode-only" alt="Marwane C. · full-stack · cybersecurity" width="100%"/>
 <img src="assets/header-light.svg#gh-light-mode-only" alt="Marwane C. · full-stack · cybersecurity" width="100%"/>
 
-Full-stack developer, cybersecurity master's student and founder of **[NT Toolkit](https://nt-toolkit.com)**.
+Full-stack developer based in France, cybersecurity master's student at **Sorbonne Université** (MSI track) and founder of **[NT Toolkit](https://nt-toolkit.com)**.
 
 **NT Toolkit**
 - **[NT Career](https://nt-toolkit.com/outils/career)**: job application tracker with one-click job import and AI-generated CVs and cover letters
