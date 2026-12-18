@@ -31,4 +31,4 @@ Je conçois des applications web, et j'héberge et surveille moi-même ce que je
 
 <img src="https://skillicons.dev/icons?i=ts,nextjs,react,tailwind,supabase,postgres,go,python,bash,linux,docker,cloudflare,githubactions,kali&perline=14" alt="Stack"/>
 
-<sub>Auto-hébergement sur VPS : Podman rootless, Cloudflare Tunnel, Tailscale (accès zero-trust), auditd, supervision et détection maison.</sub>
+<sub>Auto-hébergement, supervision et détection maison.</sub>
