@@ -1,4 +1,5 @@
-<img src="assets/header.svg" alt="Marwane C. · full-stack · cybersécurité" width="100%"/>
+<img src="assets/header-dark.svg#gh-dark-mode-only" alt="Marwane C. · full-stack · cybersécurité" width="100%"/>
+<img src="assets/header-light.svg#gh-light-mode-only" alt="Marwane C. · full-stack · cybersécurité" width="100%"/>
 
 Développeur full-stack, étudiant en Master Cybersécurité et fondateur de **[NT Toolkit](https://nt-toolkit.com)**.
 
