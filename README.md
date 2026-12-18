@@ -1,7 +1,6 @@
 <img src="assets/header.svg" alt="Marwane C. · full-stack · cybersécurité" width="100%"/>
 
-Développeur full-stack et étudiant en Master Cybersécurité.
-Je construis **[NT Toolkit](https://nt-toolkit.com)** et j'héberge, supervise et sécurise moi-même ce que je déploie.
+Développeur full-stack, étudiant en Master Cybersécurité et fondateur de **[NT Toolkit](https://nt-toolkit.com)**.
 
 **NT Toolkit**
 - **NT Career** : suivi de candidatures, import d'offres, CV et lettres générés par IA
