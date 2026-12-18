@@ -13,4 +13,4 @@ Full-stack developer, cybersecurity master's student and founder of **[NT Toolki
 
 <samp>TypeScript · Next.js · React · Supabase · PostgreSQL · Go · Python · Bash · Linux · Podman · GitHub Actions</samp>
 
-<samp><a href="https://nt-toolkit.com">nt-toolkit.com</a> · <a href="https://github.com/NT-Toolkit">@NT-Toolkit</a> · <a href="mailto:contact@nt-toolkit.com">contact</a></samp>
+<samp><a href="https://nt-toolkit.com">nt-toolkit.com</a> · <a href="https://github.com/NT-Toolkit">@NT-Toolkit</a> · <a href="mailto:marwane.chahboune@proton.me">marwane.chahboune@proton.me</a> · <a href="mailto:contact@nt-toolkit.com">contact@nt-toolkit.com</a></samp>
