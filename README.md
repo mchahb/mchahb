@@ -1,4 +1,4 @@
-<img src="assets/header.svg" alt="marwane@nt:~$ whoami" width="100%"/>
+<img src="assets/header.svg" alt="Marwane C. · full-stack · cybersécurité" width="100%"/>
 
 Développeur full-stack et étudiant en Master Cybersécurité.
 Je construis **[NT Toolkit](https://nt-toolkit.com)** et j'héberge, supervise et sécurise moi-même ce que je déploie.
