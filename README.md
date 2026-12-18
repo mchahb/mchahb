@@ -1,15 +1,15 @@
-<img src="assets/header-dark.svg#gh-dark-mode-only" alt="Marwane C. · full-stack · cybersécurité" width="100%"/>
-<img src="assets/header-light.svg#gh-light-mode-only" alt="Marwane C. · full-stack · cybersécurité" width="100%"/>
+<img src="assets/header-dark.svg#gh-dark-mode-only" alt="Marwane C. · full-stack · cybersecurity" width="100%"/>
+<img src="assets/header-light.svg#gh-light-mode-only" alt="Marwane C. · full-stack · cybersecurity" width="100%"/>
 
-Développeur full-stack, étudiant en Master Cybersécurité et fondateur de **[NT Toolkit](https://nt-toolkit.com)**.
+Full-stack developer, cybersecurity master's student and founder of **[NT Toolkit](https://nt-toolkit.com)**.
 
 **NT Toolkit**
-- **[NT Career](https://nt-toolkit.com/outils/career)** : suivi de candidatures, import d'offres, CV et lettres générés par IA
-- **NT Perf** : suivi de performance
+- **[NT Career](https://nt-toolkit.com/outils/career)**: job application tracker with one-click job import and AI-generated CVs and cover letters
+- **NT Perf**: performance tracking
 
 **Open source**
-- **[mini-siem](https://github.com/mchahb/mini-siem)** : agent de détection pour serveur Linux (auditd, SSH, alertes Discord)
-- **[vps-monitor](https://github.com/mchahb/vps-monitor)** : supervision serveur en un seul binaire Go
+- **[mini-siem](https://github.com/mchahb/mini-siem)**: lightweight detection agent for Linux servers (auditd, SSH, Discord alerts)
+- **[vps-monitor](https://github.com/mchahb/vps-monitor)**: server monitoring dashboard in a single Go binary
 
 <samp>TypeScript · Next.js · React · Supabase · PostgreSQL · Go · Python · Bash · Linux · Podman · GitHub Actions</samp>
 

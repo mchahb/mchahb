@@ -19,8 +19,8 @@
     <g class="sweep"><rect width="200" height="170" fill="url(#beam)"/><rect x="179" width="1" height="170" fill="#3fb950" opacity=".45"/></g>
   </g>
   <g text-anchor="middle">
-    <text x="430" y="52" font-size="13" letter-spacing=".5" font-family="ui-monospace,Menlo,Consolas,monospace" fill="#3fb950">full-stack · cybersécurité · NT Toolkit</text>
+    <text x="430" y="52" font-size="13" letter-spacing=".5" font-family="ui-monospace,Menlo,Consolas,monospace" fill="#3fb950">full-stack · cybersecurity · NT Toolkit</text>
     <text x="430" y="104" font-size="46" font-weight="800" letter-spacing="-1.2" fill="#e6edf3">Marwane C.</text>
-    <text x="430" y="138" font-size="17" fill="#9198a1">Je construis des outils web, et je sécurise ce que je déploie.</text>
+    <text x="430" y="138" font-size="17" fill="#9198a1">I build web tools, and I secure what I ship.</text>
   </g>
 </svg>
