@@ -1,15 +1,35 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="860" height="200" viewBox="0 0 860 200" font-family="Inter,'Segoe UI',-apple-system,Helvetica,Arial,sans-serif">
+  <style>
+    .sweep{transform:translateX(-220px);animation:sweep 7s cubic-bezier(.45,0,.25,1) infinite;will-change:transform}
+    @keyframes sweep{0%{transform:translateX(-220px)}60%,100%{transform:translateX(1080px)}}
+    @media (prefers-reduced-motion: reduce){.sweep{animation:none;transform:translateX(-220px)}}
+  </style>
   <defs>
     <pattern id="d" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.1" fill="#30363d"/></pattern>
-    <linearGradient id="beam" x1="0" x2="1"><stop offset="0" stop-color="#3fb950" stop-opacity="0"/><stop offset="1" stop-color="#3fb950" stop-opacity="0.18"/></linearGradient>
+    <pattern id="dl" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.4" fill="#3fb950"/></pattern>
+    <linearGradient id="glow" x1="0" x2="1">
+      <stop offset="0" stop-color="#fff" stop-opacity="0"/>
+      <stop offset=".85" stop-color="#fff" stop-opacity=".9"/>
+      <stop offset="1" stop-color="#fff" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="beam" x1="0" x2="1">
+      <stop offset="0" stop-color="#3fb950" stop-opacity="0"/>
+      <stop offset=".9" stop-color="#3fb950" stop-opacity=".12"/>
+      <stop offset="1" stop-color="#3fb950" stop-opacity="0"/>
+    </linearGradient>
+    <mask id="m"><rect class="sweep" x="0" y="0" width="200" height="200" fill="url(#glow)"/></mask>
     <clipPath id="c"><rect width="860" height="200" rx="14"/></clipPath>
   </defs>
   <g clip-path="url(#c)">
     <rect width="860" height="200" fill="#0d1117"/>
     <rect width="860" height="200" fill="url(#d)"/>
-    <g><rect x="-160" y="0" width="160" height="200" fill="url(#beam)"/><rect x="-2" y="0" width="2" height="200" fill="#3fb950" opacity="0.7"/>
-      <animateTransform attributeName="transform" type="translate" values="0 0;1020 0" dur="5s" repeatCount="indefinite"/></g>
+    <rect width="860" height="200" fill="url(#dl)" mask="url(#m)"/>
+    <g class="sweep">
+      <rect x="0" y="0" width="200" height="200" fill="url(#beam)"/>
+      <rect x="179" y="0" width="1.5" height="200" fill="#3fb950" opacity=".55"/>
+    </g>
   </g>
+  <rect x=".5" y=".5" width="859" height="199" rx="13.5" fill="none" stroke="#30363d"/>
   <text x="48" y="70" font-size="14" font-family="ui-monospace,Menlo,Consolas,monospace" fill="#3fb950">● full-stack · cybersécurité</text>
   <text x="46" y="128" font-size="56" font-weight="800" letter-spacing="-1.5" fill="#e6edf3">Marwane C.</text>
   <text x="48" y="164" font-size="18" fill="#8b949e">Je construis NT Toolkit, et je sécurise ce que je déploie.</text>
