@@ -4,7 +4,7 @@
 Développeur full-stack, étudiant en Master Cybersécurité et fondateur de **[NT Toolkit](https://nt-toolkit.com)**.
 
 **NT Toolkit**
-- **NT Career** : suivi de candidatures, import d'offres, CV et lettres générés par IA
+- **[NT Career](https://nt-toolkit.com/outils/career)** : suivi de candidatures, import d'offres, CV et lettres générés par IA
 - **NT Perf** : suivi de performance
 
 **Open source**
